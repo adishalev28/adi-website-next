@@ -85,7 +85,7 @@ export default function ClinicVideo() {
           style={{
             marginBottom: "12px",
             fontSize: "14px",
-            letterSpacing: "2px",
+            letterSpacing: "0.5px",
             color: C.goldDark,
             fontWeight: 500,
           }}

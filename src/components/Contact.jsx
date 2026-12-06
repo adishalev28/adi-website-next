@@ -19,7 +19,7 @@ export default function Contact() {
             background: "#25D366", color: C.bark, padding: "16px 40px",
             borderRadius: "50px", fontSize: "16px", fontWeight: 800,
             textDecoration: "none", display: "flex", alignItems: "center", gap: "10px",
-            boxShadow: "0 4px 24px rgba(37,211,102,0.35)",
+            boxShadow: "0 4px 12px rgba(0,0,0,0.25)",
           }}>
             <WaSvg size={22} />
             שלחו הודעה ב-WhatsApp

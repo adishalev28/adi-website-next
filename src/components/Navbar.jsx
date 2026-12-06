@@ -62,7 +62,8 @@ export default function Navbar({ basePath = "" }) {
           {links.map(l => (
             <a key={l.href} href={l.href} className="nav-link" style={{
               fontSize: "13px", fontWeight: 600,
-              color: filled ? C.barkLight : "rgba(255,255,255,0.85)",
+              color: filled ? C.bark : "white",
+              textShadow: filled ? "none" : "0 1px 3px rgba(0,0,0,0.45)",
               textDecoration: "none", transition: "color 0.3s",
               letterSpacing: "0.5px",
             }}>{l.label}</a>
