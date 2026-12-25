@@ -8,7 +8,7 @@ import { C } from "@/lib/constants";
 export default function LegalPageLayout({ title, lastUpdated, children }) {
   return (
     <>
-      <Navbar />
+      <Navbar basePath="/" />
 
       <header style={{
         background: `linear-gradient(135deg, ${C.sageDark} 0%, ${C.sageDeep} 100%)`,

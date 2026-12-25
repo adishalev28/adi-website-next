@@ -67,8 +67,7 @@ src/
 - **גוף ראשון** - "בקליניקה שלי", "אני מטפל" (לא "של עדי שלו", לא "אנחנו")
 - **Alt texts** - "בקליניקה בראשון לציון" (לא "של עדי שלו")
 - **דיקור וכאב** - לא לכתוב "לא כואב". חלק מהנקודות עוקצות בהתחלה
-- **שיטת דונג** - לבעיות פנימיות (חרדה, שינה, עיכול)
-- **שיטת ד"ר טאן** - לכאבים (גב, צוואר, כתפיים)
+- **שיטת מאסטר דונג בלבד** - גם לכאבים וגם לבעיות פנימיות. לא מזכירים את ד"ר טאן
 - **משך טיפול** - "כשעה" + שילוב כלים מהרפואה הסינית
 
 ## 🎯 SEO STANDARD - חובה לכל דף/מאמר חדש
@@ -80,7 +79,7 @@ src/
 ```js
 export const metadata = {
   title: "מילת מפתח ראשית + מיקום | שם הברנד",     // לדוגמה: "דיקור סיני לכאבי גב | עדי שלו"
-  description: "מילת מפתח ראשית בתחילה. תועלת. שיטת דונג/טאן. תיאום תור בוואטסאפ.", // 150-160 תווים
+  description: "מילת מפתח ראשית בתחילה. תועלת. שיטת מאסטר דונג. תיאום תור בוואטסאפ.", // 150-160 תווים
   keywords: ["מילה1", "מילה2 + מיקום", "שם הברנד"],
   alternates: { canonical: "https://adishalev.co.il/SLUG" },
   openGraph: {
@@ -119,7 +118,7 @@ import { ArticleSchema, BreadcrumbSchema } from "@/components/SchemaMarkup";
 ### 4. לעדכן `src/app/sitemap.js`
 להוסיף את ה-URL החדש:
 ```js
-{ url: `${baseUrl}/blog/NEW-SLUG`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.75 }
+{ url: `${baseUrl}/blog/NEW-SLUG`, lastModified: "YYYY-MM-DD", changeFrequency: "monthly", priority: 0.75 }
 ```
 
 ### 5. חובה אחרי deploy
