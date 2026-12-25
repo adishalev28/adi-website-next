@@ -32,26 +32,26 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/reviews`,
-      lastModified: "2026-08-13",
+      lastModified: "2026-12-25",
       changeFrequency: "weekly",
       priority: 0.8,
     },
     // שירותים
     {
       url: `${baseUrl}/dikur-sini`,
-      lastModified: "2026-10-10",
+      lastModified: "2026-12-25",
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/shiatsu`,
-      lastModified: "2026-09-20",
+      lastModified: "2026-12-25",
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/cupping`,
-      lastModified: "2026-09-20",
+      lastModified: "2026-12-25",
       changeFrequency: "monthly",
       priority: 0.9,
     },
