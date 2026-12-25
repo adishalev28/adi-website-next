@@ -108,9 +108,14 @@ export function LocalBusinessSchema() {
         name: "מכללת רידמן לרפואה משלימה",
       },
       affiliation: {
-        "@type": "MedicalOrganization",
-        name: "מכבי טבעי",
-        description: "מטפל בדיקור סיני ושיאצו במסגרת מכבי טבעי מעל 6 שנים",
+        "@type": "OrganizationRole",
+        roleName: "מטפל בדיקור סיני ושיאצו",
+        startDate: "2020-09",
+        endDate: "2026-09",
+        affiliation: {
+          "@type": "MedicalOrganization",
+          name: "מכבי טבעי",
+        },
       },
       knowsAbout: [
         "דיקור סיני",
